@@ -1,1 +1,1 @@
-Schema of the PostgreSQL database
+![Database Schema](https://github.com/jdrichardsappacad/mod-5-extra-resources/blob/main/assets/dbschemas/quora.jpg?raw=true)
