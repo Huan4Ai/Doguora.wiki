@@ -6,3 +6,6 @@ This example will be based off Quora.
 
 ## [[Feature List | Feature List]]
 List of features needed for the minimum viable product, MVP
+
+## [[Database Schema | Database Schema]]
+Schema of the PostgreSQL database
