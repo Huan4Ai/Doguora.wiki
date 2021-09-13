@@ -13,3 +13,5 @@
 * Logged in users can post answers on questions.
 * Logged in users can edit and delete their own answers.
 * All users can view answers or questions.
+## Search Questions
+* Users can search for questions by name in a search bar.
